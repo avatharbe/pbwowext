@@ -32,6 +32,9 @@ class pbwow_module
 
 		$this->tpl_name = 'acp_pbwow3';
 
+		$form_key = 'acp_pbwow';
+		add_form_key($form_key);
+
 		$db_tools = $phpbb_container->get('dbal.tools');
 
 		$this->pbwow_config_table = $phpbb_container->getParameter('tables.pbwowext_config');
@@ -97,6 +100,11 @@ class pbwow_module
 
 		$cfg_array = (isset($_REQUEST['config'])) ? utf8_normalize_nfc($request->variable('config', array('' => ''), true)) : $new_config;
 		$error = array();
+
+		if ($submit && !check_form_key($form_key))
+		{
+			$error[] = $user->lang['FORM_INVALID'];
+		}
 
 		// We validate the complete config if we want
 		validate_config_vars($display_vars['vars'], $cfg_array, $error);

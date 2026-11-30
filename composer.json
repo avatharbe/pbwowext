@@ -3,8 +3,8 @@
     "type": "phpbb-extension",
     "description": "This extension enhances the pbWoW style",
     "homepage": "https://github.com/avatharbe/pbwowext",
-    "version": "3.3.3",
-    "time": "2026-10-04",
+    "version": "3.3.4",
+    "time": "2026-11-30",
     "license": "GPL-2.0",
     "authors": [
         {
@@ -31,10 +31,10 @@
             "phpbb/phpbb": ">=3.3.0,<4.0.0@dev"
         },
         "version-check": {
-            "protocol": "https://",
-            "host": "avathar.be",
-            "directory": "/versioncheck",
-            "filename": "pbwowext.json"
+            "host": "raw.githubusercontent.com",
+            "directory": "/avatharbe/pbwowext/develop33/contrib",
+            "filename": "pbwowext.json",
+            "ssl": true
         }
     }
 }

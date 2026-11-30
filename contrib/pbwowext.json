@@ -1,0 +1,22 @@
+{
+   "unstable":{
+      "3.3":{
+           "current":"3.3.4",
+           "style_version":"3.3.22",
+           "download":"https://www.avathar.be/forum/app.php/dlext/details?df_id=37",
+           "announcement":"https://github.com/avatharbe/pbwowext/releases/tag/v3.3.4",
+           "eol":"",
+           "security":false
+        }
+   },
+   "stable":{
+      "3.3":{
+           "current":"3.3.4",
+           "style_version":"3.3.22",
+           "download":"https://www.avathar.be/forum/app.php/dlext/details?df_id=37",
+           "announcement":"https://github.com/avatharbe/pbwowext/releases/tag/v3.3.4",
+           "eol":"",
+           "security":false
+        }
+   }
+}

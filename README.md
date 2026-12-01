@@ -27,7 +27,6 @@ Found in the ACP under `Extensions -> PBWoW`.
 - **Fixed background position** — stop the background (including video) scrolling with the page
 
 #### Extension integrations
-All integrations are optional soft dependencies — PBWoW works without any of them.
 - [QuickStyle](https://github.com/avatharbe/QuickStyle) (avathar/quickstyle) — its style switcher renders inside the top-bar via the `quickstyle_event` template event
 - [Recent Topics](https://github.com/avatharbe/RecentTopics) (avathar/recenttopics) — owns the index advertisement block. PBWoW provided this until 3.3.2; configure it now under `ACP -> Extensions -> Recent Topics`, where PBWoW still supplies the donate button styling for the supported styles.
 
